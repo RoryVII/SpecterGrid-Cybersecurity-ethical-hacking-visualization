@@ -1,0 +1,19 @@
+# PyInstaller Build Outputs
+build/
+dist/
+*.spec
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Exported Lab Reports & OS Files
+SpecterGrid_Report_*.md
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -10,13 +10,19 @@
 
 See how legitimate users, clean packets, and everyday systems communicate before any threat occurs.
 
+![SpecterGrid Normal Operations](norm_sc.png)
+
 #### 2. 🔴 Attacker Mode (Live Exploit in Progress)
 
 Trigger real-time attack vectors—watch ARP tables poison, SQL query trees break open, botnets flood TCP queues, and GPUs race to crack weak hashes.
 
+![SpecterGrid Attacker Mode](attacker_sc.png)
+
 #### 3. 🛡️ Defending Mode (Blue-Team Shield Engaged)
 
 Activate enterprise countermeasures—Dynamic ARP Inspection, Prepared Statements, SYN Cookies, CSP, EDR containment, and DPoP Token Binding—to block the attack live.
+
+![SpecterGrid Defending Mode](defender_sc.png)
 
 ### ✨ Interactive CEH Cyber Labs (8 Modules)
 
